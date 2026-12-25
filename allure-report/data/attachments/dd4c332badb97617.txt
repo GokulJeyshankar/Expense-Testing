@@ -1,0 +1,29 @@
+
+<--- Last few GCs --->
+
+[22824:000002655EA70000]    43636 ms: Scavenge 64.9 (79.2) -> 59.7 (97.8) MB, pooled: 0 MB, 4.88 / 0.07 ms  (average mu = 0.998, current mu = 0.999) task; 
+[22824:000002655EA70000]    43671 ms: Mark-Compact 59.9 (97.8) -> 52.2 (96.4) MB, pooled: 0 MB, 10.13 / 0.04 ms  (+ 19.8 ms in 215 steps since start of marking, biggest step 0.5 ms, walltime since start of marking 34 ms) (average mu = 0.997, current mu = 
+FATAL ERROR: Zone Allocation failed - process out of memory
+----- Native stack trace -----
+
+ 1: 00007FF67F1590C6 
+ 2: 00007FF67F159604 
+ 3: 00007FF67DD63617 
+ 4: 00007FF67D6DB506 
+ 5: 00007FF67D2920C3 
+ 6: 00007FF67D4C35FE 
+ 7: 00007FF67D4C39EB 
+ 8: 00007FF67D4C19AF 
+ 9: 00007FF67D4C11A9 
+10: 00007FF67D4BF96F 
+11: 00007FF67D4BECC7 
+12: 00007FF67D5AC3F1 
+13: 00007FF67D5A957A 
+14: 00007FF67DCD72CF 
+15: 00007FF67D5AB05B 
+16: 00007FF67E562CEF 
+17: 00007FF67F099BDB 
+18: 00007FF67DDB8A26 
+19: 00007FF67F49F483 
+20: 00007FFCC9D87374 
+21: 00007FFCCA11CC91 

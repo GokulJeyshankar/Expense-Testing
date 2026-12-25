@@ -1,0 +1,23 @@
+ console.log('Devices:', devices.length);
+
+  const device = devices[0];
+
+  console.log('Model:', device.model());
+  console.log('Serial:', device.serial());
+
+  // Android Calculator package
+  await device.shell('am force-stop com.google.android.calculator');
+  await device.shell(
+    'monkey -p com.google.android.calculator 1'
+  );
+
+  await device.wait({ state: 'attached' });
+
+  await device.screenshot({
+    path: 'calculator.png'
+  });
+
+  await device.close();
+
+
+
